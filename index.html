@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>KINGAD — Creative Developer & Designer</title>
+  <meta name="description" content="Kingad — Creative developer & designer crafting beautiful digital experiences."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- ══════════════════════════════════════
+     MOBILE MENU OVERLAY
+══════════════════════════════════════ -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#home"      onclick="closeMobile()">Home</a>
+  <a href="#about"     onclick="closeMobile()">About</a>
+  <a href="#service"   onclick="closeMobile()">Services</a>
+  <a href="#tools"     onclick="closeMobile()">Tools</a>
+  <a href="#portfolio" onclick="closeMobile()">Portfolio</a>
+  <a href="#contact"   onclick="closeMobile()">Contact</a>
+  <a href="#contact" class="btn-hire-mobile" onclick="closeMobile()">Hire Me</a>
+</div>
+
+<!-- ══════════════════════════════════════
+     NAVIGATION
+
+══════════════════════════════════════ -->
+<nav>
+  <a href="#home" class="nav-logo">
+    <span class="">✦</span> KINGAD.
+  </a>
+
+  
+  <a href="#contact" class="btn-hire">Hire Me</a>
+
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" onclick="toggleMobile()">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- ══════════════════════════════════════
+     HERO
+══════════════════════════════════════ -->
+<section id="home">
+  <div class="hero-content">
+    <div class="hero-badge">
+      <span class="dot"></span> Available for Freelance Work
+    </div>
+
+    <h1 class="hero-title">
+      Creative<br/>
+      <span class="accent-line">Developer</span><br/>
+      &amp; Designer
+    </h1>
+
+    <p class="hero-subtitle">
+      I craft beautiful, functional digital experiences — blending clean code with intentional design to bring ideas to life.
+    </p>
+
+    <div class="hero-cta">
+      <a href="#portfolio" class="btn-primary">View My Work →</a>
+      <a href="#contact"   class="btn-outline">Let's Talk</a>
+    </div>
+  </div>
+
+  <div class="hero-visual">
+    <div class="hero-avatar-wrap">
+      <div class="avatar-placeholder">
+        <!-- Avatar illustration -->
+        <svg viewBox="0 0 240 290" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- Body -->
+          <rect x="60" y="180" width="120" height="110" rx="16" fill="rgba(255,255,255,0.12)"/>
+          <!-- Shirt detail -->
+          <path d="M100 180 L120 210 L140 180" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+          <!-- Neck -->
+          <rect x="105" y="158" width="30" height="28" rx="8" fill="rgba(255,255,255,0.18)"/>
+          <!-- Head -->
+          <ellipse cx="120" cy="130" rx="52" ry="56" fill="rgba(255,255,255,0.18)"/>
+          <!-- Hair -->
+          <ellipse cx="120" cy="82" rx="52" ry="22" fill="rgba(255,255,255,0.22)"/>
+          <rect x="68" y="82" width="16" height="28" rx="8" fill="rgba(255,255,255,0.22)"/>
+          <rect x="156" y="82" width="16" height="28" rx="8" fill="rgba(255,255,255,0.22)"/>
+          <!-- Eyes -->
+          <ellipse cx="103" cy="132" rx="7" ry="8" fill="rgba(255,255,255,0.85)"/>
+          <ellipse cx="137" cy="132" rx="7" ry="8" fill="rgba(255,255,255,0.85)"/>
+          <ellipse cx="105" cy="133" rx="4" ry="5" fill="rgba(10,31,168,0.8)"/>
+          <ellipse cx="139" cy="133" rx="4" ry="5" fill="rgba(10,31,168,0.8)"/>
+          <!-- Smile -->
+          <path d="M107 152 Q120 162 133 152" stroke="rgba(255,255,255,0.6)" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+          <!-- Arms -->
+          <rect x="28" y="182" width="38" height="16" rx="8" fill="rgba(255,255,255,0.12)" transform="rotate(15 28 190)"/>
+          <rect x="174" y="182" width="38" height="16" rx="8" fill="rgba(255,255,255,0.12)" transform="rotate(-15 212 190)"/>
+        </svg>
+      </div>
+
+      <a href="#" class="hero-download-badge" title="Download CV">
+        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+          <path d="M12 15V3m0 12l-4-4m4 4l4-4M2 17l.621 2.485A2 2 0 004.561 21h14.878a2 2 0 001.94-1.515L22 17"/>
+        </svg>
+        <span>CV</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     SKILLS MARQUEE
+══════════════════════════════════════ -->
+<div class="skills-bar">
+  <div class="skills-track">
+    <span class="skill-item"><span class="cross">✦</span> UI/UX Design</span>
+    <span class="skill-item"><span class="cross">✦</span> React Development</span>
+    <span class="skill-item"><span class="cross">✦</span> Node.js</span>
+    <span class="skill-item"><span class="cross">✦</span> Figma</span>
+    <span class="skill-item"><span class="cross">✦</span> TypeScript</span>
+    <span class="skill-item"><span class="cross">✦</span> Next.js</span>
+    <span class="skill-item"><span class="cross">✦</span> Framer Motion</span>
+    <span class="skill-item"><span class="cross">✦</span> Tailwind CSS</span>
+    <!-- Duplicate for seamless loop -->
+    <span class="skill-item"><span class="cross">✦</span> UI/UX Design</span>
+    <span class="skill-item"><span class="cross">✦</span> React Development</span>
+    <span class="skill-item"><span class="cross">✦</span> Node.js</span>
+    <span class="skill-item"><span class="cross">✦</span> Figma</span>
+    <span class="skill-item"><span class="cross">✦</span> TypeScript</span>
+    <span class="skill-item"><span class="cross">✦</span> Next.js</span>
+    <span class="skill-item"><span class="cross">✦</span> Framer Motion</span>
+    <span class="skill-item"><span class="cross">✦</span> Tailwind CSS</span>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════
+     ABOUT
+══════════════════════════════════════ -->
+<section id="about">
+  <div class="about-grid">
+
+    <div class="about-photo-wrap reveal">
+      <div class="about-photo">
+        <svg viewBox="0 0 200 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="100" cy="95" rx="48" ry="52" fill="rgba(255,255,255,0.2)"/>
+          <ellipse cx="100" cy="55" rx="48" ry="20" fill="rgba(255,255,255,0.25)"/>
+          <rect x="75" y="138" width="50" height="82" rx="14" fill="rgba(255,255,255,0.15)"/>
+          <ellipse cx="84" cy="97" rx="6" ry="7" fill="rgba(255,255,255,0.9)"/>
+          <ellipse cx="116" cy="97" rx="6" ry="7" fill="rgba(255,255,255,0.9)"/>
+          <ellipse cx="86" cy="98" rx="3.5" ry="4.5" fill="rgba(10,31,168,0.75)"/>
+          <ellipse cx="118" cy="98" rx="3.5" ry="4.5" fill="rgba(10,31,168,0.75)"/>
+          <path d="M89 114 Q100 122 111 114" stroke="rgba(255,255,255,0.65)" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+        </svg>
+      </div>
+    </div>
+
+    <div class="about-text">
+      <span class="about-label reveal">About Me</span>
+      <h2 class="about-title reveal">Building Digital Experiences That Matter</h2>
+      <p class="about-body reveal">
+        I'm Kingad — a creative developer and designer with a passion for building beautiful, functional products. I specialize in full-stack web development and UI/UX design, bridging the gap between design and code.
+      </p>
+      <p class="about-body reveal">
+        With years of hands-on experience, I've worked with startups and established brands to deliver polished digital products — from complex web apps to pixel-perfect landing pages.
+      </p>
+      <a href="#" class="btn-cv reveal">
+        <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path d="M12 15V3m0 12l-4-4m4 4l4-4M2 17l.621 2.485A2 2 0 004.561 21h14.878a2 2 0 001.94-1.515L22 17"/>
+        </svg>
+        Download CV
+      </a>
+    </div>
+  </div>
+
+  <div class="stats-row">
+    <div class="stat-card reveal">
+      <div class="stat-num">3<sup>+</sup></div>
+      <div class="stat-label">Years Experience</div>
+    </div>
+    <div class="stat-card stat-mid reveal">
+      <p>"Design is not just what it looks like — it's how it works."</p>
+    </div>
+    <div class="stat-card reveal">
+      <div class="stat-num">50<sup>+</sup></div>
+      <div class="stat-label">Projects Delivered</div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     SERVICES
+══════════════════════════════════════ -->
+<section id="service">
+  <div class="section-header">
+    <span class="section-label reveal">What I Do</span>
+    <h2 class="section-title reveal">Services I Offer</h2>
+  </div>
+
+  <div class="services-grid">
+    <div class="service-card reveal">
+      <div class="service-icon">
+        <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+          <rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8m-4-4v4"/>
+        </svg>
+      </div>
+      <h3>Web Development</h3>
+      <p>Full-stack web applications built with modern frameworks like React, Next.js, and Node.js. Clean code, great performance.</p>
+    </div>
+
+    <div class="service-card reveal">
+      <div class="service-icon">
+        <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+          <rect x="5" y="2" width="14" height="20" rx="2"/><circle cx="12" cy="17" r="1"/>
+        </svg>
+      </div>
+      <h3>UI/UX Design</h3>
+      <p>User-centered design that balances aesthetics and usability. From wireframes to high-fidelity prototypes in Figma.</p>
+    </div>
+
+    <div class="service-card reveal">
+      <div class="service-icon">
+        <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+          <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+        </svg>
+      </div>
+      <h3>Brand Identity</h3>
+      <p>Distinctive brand systems — logos, color palettes, typography, and guidelines that make your brand memorable.</p>
+    </div>
+
+    <div class="service-card reveal">
+      <div class="service-icon">
+        <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+          <path d="M13 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V9z"/><polyline points="13 2 13 9 20 9"/>
+        </svg>
+      </div>
+      <h3>Frontend Engineering</h3>
+      <p>Pixel-perfect implementations of designs with a focus on performance, accessibility, and cross-browser compatibility.</p>
+    </div>
+
+    <div class="service-card reveal">
+      <div class="service-icon">
+        <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/>
+        </svg>
+      </div>
+      <h3>SEO Optimization</h3>
+      <p>Technical SEO audits and implementation to improve your site's visibility, speed, and ranking on search engines.</p>
+    </div>
+
+    <div class="service-card reveal">
+      <div class="service-icon">
+        <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+          <path d="M12 20h9M16.5 3.5a2.121 2.121 0 013 3L7 19l-4 1 1-4L16.5 3.5z"/>
+        </svg>
+      </div>
+      <h3>Content Strategy</h3>
+      <p>Helping brands find their voice — content planning, copywriting direction, and communication frameworks.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     TOOLS & TECHNOLOGIES
+══════════════════════════════════════ -->
+<section id="tools">
+  <div class="tools-inner">
+    <div class="tools-header">
+      <span class="section-label reveal">My Stack</span>
+      <h2 class="section-title reveal">Tools &amp; Technologies</h2>
+      <p class="reveal">The tools and technologies I use to bring ideas to life, from design to deployment.</p>
+    </div>
+
+    <div class="tools-grid">
+
+      <div class="tools-category reveal">
+        <div class="tools-category-header">
+          <div class="tools-icon">🎨</div>
+          <div class="tools-category-name">Design</div>
+        </div>
+        <ul class="tools-list">
+          <li>
+            <span class="tool-dot"></span>
+            <div class="tool-info">
+              <span class="tool-name">Figma</span>
+              <span class="tool-desc">UI design, prototyping & design systems</span>
+            </div>
+          </li>
+          <li>
+            <span class="tool-dot"></span>
+            <div class="tool-info">
+              <span class="tool-name">Adobe Illustrator</span>
+              <span class="tool-desc">Vector graphics & brand identity work</span>
+            </div>
+          </li>
+          <li>
+            <span class="tool-dot"></span>
+            <div class="tool-info">
+              <span class="tool-name">Framer</span>
+              <span class="tool-desc">Interactive prototyping & no-code sites</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="tools-category reveal">
+        <div class="tools-category-header">
+          <div class="tools-icon">⚡</div>
+          <div class="tools-category-name">Frontend</div>
+        </div>
+        <ul class="tools-list">
+          <li>
+            <span class="tool-dot"></span>
+            <div class="tool-info">
+              <span class="tool-name">React / Next.js</span>
+              <span class="tool-desc">Component-driven UI with SSR/SSG</span>
+            </div>
+          </li>
+          <li>
+            <span class="tool-dot"></span>
+            <div class="tool-info">
+              <span class="tool-name">TypeScript</span>
+              <span class="tool-desc">Type-safe JavaScript for scalable apps</span>
+            </div>
+          </li>
+          <li>
+            <span class="tool-dot"></span>
+            <div class="tool-info">
+              <span class="tool-name">Tailwind CSS</span>
+              <span class="tool-desc">Utility-first, rapid UI styling</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="tools-category reveal">
+        <div class="tools-category-header">
+          <div class="tools-icon">🔧</div>
+          <div class="tools-category-name">Backend</div>
+        </div>
+        <ul class="tools-list">
+          <li>
+            <span class="tool-dot"></span>
+            <div class="tool-info">
+              <span class="tool-name">Node.js / Express</span>
+              <span class="tool-desc">REST APIs and server-side logic</span>
+            </div>
+          </li>
+          <li>
+            <span class="tool-dot"></span>
+            <div class="tool-info">
+              <span class="tool-name">PostgreSQL / MongoDB</span>
+              <span class="tool-desc">Relational and document databases</span>
+            </div>
+          </li>
+          <li>
+            <span class="tool-dot"></span>
+            <div class="tool-info">
+              <span class="tool-name">Supabase / Firebase</span>
+              <span class="tool-desc">BaaS for auth, storage, real-time data</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="tools-category reveal">
+        <div class="tools-category-header">
+          <div class="tools-icon">🚀</div>
+          <div class="tools-category-name">DevOps &amp; Deploy</div>
+        </div>
+        <ul class="tools-list">
+          <li>
+            <span class="tool-dot"></span>
+            <div class="tool-info">
+              <span class="tool-name">Vercel / Netlify</span>
+              <span class="tool-desc">CI/CD and edge deployments</span>
+            </div>
+          </li>
+          <li>
+            <span class="tool-dot"></span>
+            <div class="tool-info">
+              <span class="tool-name">Git / GitHub</span>
+              <span class="tool-desc">Version control and collaboration</span>
+            </div>
+          </li>
+          <li>
+            <span class="tool-dot"></span>
+            <div class="tool-info">
+              <span class="tool-name">Docker</span>
+              <span class="tool-desc">Containerization for consistent envs</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     PORTFOLIO
+══════════════════════════════════════ -->
+<section id="portfolio">
+  <div class="section-header">
+    <span class="section-label reveal">My Work</span>
+    <h2 class="section-title reveal">Selected Projects</h2>
+  </div>
+
+  <div class="filter-tabs reveal">
+    <button class="filter-btn active" onclick="filterPortfolio(this,'all')">All</button>
+    <button class="filter-btn" onclick="filterPortfolio(this,'web')">Web Dev</button>
+    <button class="filter-btn" onclick="filterPortfolio(this,'design')">Design</button>
+    <button class="filter-btn" onclick="filterPortfolio(this,'brand')">Branding</button>
+  </div>
+
+  <div class="portfolio-grid">
+
+    <div class="portfolio-card reveal" data-cat="web">
+      <div class="portfolio-img">
+        <div class="portfolio-img-inner">
+          <svg viewBox="0 0 80 80" fill="none" stroke="rgba(255,255,255,0.6)" stroke-width="1.5">
+            <rect x="8" y="12" width="64" height="48" rx="4"/>
+            <path d="M8 22h64M20 12v10M60 12v10"/>
+            <rect x="16" y="30" width="20" height="14" rx="2"/>
+            <path d="M44 30h20M44 40h14"/>
+          </svg>
+        </div>
+      </div>
+      <div class="portfolio-info">
+        <p class="portfolio-tag">Web Development</p>
+        <p class="portfolio-name">
+          SaaS Dashboard
+          <span class="portfolio-arrow">→</span>
+        </p>
+      </div>
+    </div>
+
+    <div class="portfolio-card reveal" data-cat="design">
+      <div class="portfolio-img">
+        <div class="portfolio-img-inner">
+          <svg viewBox="0 0 80 80" fill="none" stroke="rgba(255,255,255,0.6)" stroke-width="1.5">
+            <rect x="10" y="10" width="26" height="26" rx="3"/>
+            <rect x="44" y="10" width="26" height="26" rx="3"/>
+            <rect x="10" y="44" width="26" height="26" rx="3"/>
+            <rect x="44" y="44" width="26" height="26" rx="3"/>
+          </svg>
+        </div>
+      </div>
+      <div class="portfolio-info">
+        <p class="portfolio-tag">UI/UX Design</p>
+        <p class="portfolio-name">
+          E-Commerce App
+          <span class="portfolio-arrow">→</span>
+        </p>
+      </div>
+    </div>
+
+    <div class="portfolio-card reveal" data-cat="brand">
+      <div class="portfolio-img">
+        <div class="portfolio-img-inner">
+          <svg viewBox="0 0 80 80" fill="none" stroke="rgba(255,255,255,0.6)" stroke-width="1.5">
+            <polygon points="40,8 72,28 72,52 40,72 8,52 8,28"/>
+            <circle cx="40" cy="40" r="14"/>
+            <line x1="40" y1="8" x2="40" y2="26"/>
+            <line x1="40" y1="54" x2="40" y2="72"/>
+            <line x1="8" y1="28" x2="26" y2="33"/>
+            <line x1="54" y1="47" x2="72" y2="52"/>
+          </svg>
+        </div>
+      </div>
+      <div class="portfolio-info">
+        <p class="portfolio-tag">Branding</p>
+        <p class="portfolio-name">
+          Brand Identity System
+          <span class="portfolio-arrow">→</span>
+        </p>
+      </div>
+    </div>
+
+    <div class="portfolio-card reveal" data-cat="web">
+      <div class="portfolio-img">
+        <div class="portfolio-img-inner">
+          <svg viewBox="0 0 80 80" fill="none" stroke="rgba(255,255,255,0.6)" stroke-width="1.5">
+            <rect x="8" y="16" width="64" height="48" rx="4"/>
+            <path d="M24 40h32M24 50h20M32 30l8 8-8 8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+      </div>
+      <div class="portfolio-info">
+        <p class="portfolio-tag">Web Development</p>
+        <p class="portfolio-name">
+          Portfolio CMS
+          <span class="portfolio-arrow">→</span>
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     CONTACT
+══════════════════════════════════════ -->
+<section id="contact">
+  <div class="contact-inner">
+    <p class="section-label reveal">Contact</p>
+    <h2 class="section-title reveal">Let's Work Together</h2>
+    <p class="contact-sub reveal">
+      Have a project in mind? I'd love to hear about it. Send me a message and let's create something great.
+    </p>
+
+    <form class="contact-form reveal" onsubmit="handleSubmit(event)">
+      <div class="input-group">
+        <input type="text"  placeholder="Your Name"  required/>
+        <input type="email" placeholder="Your Email" required/>
+      </div>
+      <input type="text" placeholder="Subject"/>
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn-send">Send Message →</button>
+    </form>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     FOOTER
+══════════════════════════════════════ -->
+<footer>
+  <a href="#home" class="footer-logo">
+    <span class="plus">✦</span> KINGAD.
+  </a>
+ 
+  <p class="footer-copy">© 2025 Kingad. All rights reserved.</p>
+</footer>
+
+<!-- ══════════════════════════════════════
+     JAVASCRIPT
+══════════════════════════════════════ -->
+<script>
+  /* ── Reveal on scroll ── */
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach((entry, i) => {
+      if (entry.isIntersecting) {
+        entry.target.style.transitionDelay = (i % 5) * 0.08 + 's';
+        entry.target.classList.add('visible');
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1 });
+
+  document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+  /* ── Active nav link on scroll ── */
+  const sections  = document.querySelectorAll('section[id]');
+  const navLinks  = document.querySelectorAll('.nav-links a');
+
+  window.addEventListener('scroll', () => {
+    let current = '';
+    sections.forEach(s => {
+      if (window.scrollY >= s.offsetTop - 120) current = s.id;
+    });
+    navLinks.forEach(a => {
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }, { passive: true });
+
+  /* ── Portfolio filter ── */
+  function filterPortfolio(btn, cat) {
+    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    document.querySelectorAll('.portfolio-card').forEach(card => {
+      const show = cat === 'all' || card.dataset.cat === cat;
+      card.style.display = show ? '' : 'none';
+    });
+  }
+
+  /* ── Contact form ── */
+  function handleSubmit(e) {
+    e.preventDefault();
+    const btn = e.target.querySelector('.btn-send');
+    btn.textContent = 'Message Sent! ✓';
+    btn.style.background = '#4cff91';
+    btn.style.color = '#0a1fa8';
+    btn.disabled = true;
+    setTimeout(() => {
+      btn.textContent = 'Send Message →';
+      btn.style.background = '';
+      btn.style.color = '';
+      btn.disabled = false;
+      e.target.reset();
+    }, 3200);
+  }
+
+  /* ── Mobile menu ── */
+  function toggleMobile() {
+    const menu   = document.getElementById('mobileMenu');
+    const toggle = document.getElementById('navToggle');
+    const open   = menu.classList.toggle('open');
+    toggle.classList.toggle('open', open);
+    document.body.style.overflow = open ? 'hidden' : '';
+  }
+
+  function closeMobile() {
+    document.getElementById('mobileMenu').classList.remove('open');
+    document.getElementById('navToggle').classList.remove('open');
+    document.body.style.overflow = '';
+  }
+</script>
+</body>
+</html>
